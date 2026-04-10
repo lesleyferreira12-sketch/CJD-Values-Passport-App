@@ -1,0 +1,14 @@
+{
+  "name": "CJD Values Passport",
+  "short_name": "Values Passport",
+  "description": "Colégio Júlio Dinis International School Values Passport",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a4a75",
+  "theme_color": "#1a4a75",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
